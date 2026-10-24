@@ -1,0 +1,3 @@
+include README.zh-CN.md DESIGN.md CONTRIBUTING.md SECURITY.md VERIFICATION.md
+recursive-include examples *.py
+recursive-include tests *.py
